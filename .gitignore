@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*_vars.txt
+variables.txt
+*.pem
+*.key
+
+# Databases, Logs & Media
+*.db
+*.sqlite3
+*.log
+*_logs*.txt
+logs*.txt
+*.mp3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
